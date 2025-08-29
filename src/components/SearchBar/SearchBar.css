@@ -1,0 +1,112 @@
+.search-bar {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.search-input-container {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1;
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0.25rem 0.5rem;
+  min-width: auto;
+  height: auto;
+  background: transparent;
+  border: none;
+  color: #6c757d;
+  z-index: 1;
+}
+
+.search-clear-btn:hover {
+  color: #dc3545;
+  background: transparent;
+}
+
+.search-submit-btn {
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.search-status {
+  padding: 0.75rem 1rem;
+  background-color: #e3f2fd;
+  border: 1px solid #bbdefb;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.search-indicator {
+  font-size: 0.875rem;
+  color: #1565c0;
+}
+
+.search-indicator strong {
+  font-weight: 600;
+}
+
+.search-input.searching {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'%3E%3Cpath fill='%236c757d' d='M12,4a8,8,0,0,1,7.89,6.7A1.53,1.53,0,0,0,21.38,12h0a1.5,1.5,0,0,0,1.48-1.75,11,11,0,0,0-21.72,0A1.5,1.5,0,0,0,2.62,12h0a1.53,1.53,0,0,0,1.49-1.3A8,8,0,0,1,12,4Z'%3E%3CanimateTransform attributeName='transform' dur='0.75s' repeatCount='indefinite' type='rotate' values='0 12 12;360 12 12'/%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 3rem center;
+  background-size: 16px 16px;
+}
+
+@media (max-width: 768px) {
+  .search-form {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+  
+  .search-input-container {
+    width: 100%;
+  }
+  
+  .search-submit-btn {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .search-clear-btn {
+    right: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar {
+    margin-bottom: 1.5rem;
+  }
+  
+  .search-form {
+    gap: 0.5rem;
+  }
+  
+  .search-status {
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .search-indicator {
+    font-size: 0.75rem;
+  }
+}
